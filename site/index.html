@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polhem documentation</title>
+  <meta name="description" content="The documentation of the Polhem open-source .NET libraries and tools.">
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #ffffff;
+      --text: #1c1e21;
+      --secondary: #5a5f66;
+      --border: #d5d8dc;
+      --link: #185fa5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #1b1b1d;
+        --text: #e3e3e3;
+        --secondary: #a9adb3;
+        --border: #44474c;
+        --link: #85b7eb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.6 system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    }
+    header, main, footer { max-width: 48rem; margin: 0 auto; padding: 0 1rem; }
+    header { padding-top: 5rem; padding-bottom: 2.5rem; text-align: center; }
+    h1 { margin: 0; font-size: 2rem; line-height: 1.25; }
+    h2 { margin: 0; font-size: 1.25rem; }
+    p { margin: 0.5rem 0 0; color: var(--secondary); }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+    article { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 0.75rem; padding: 1.25rem; }
+    .languages { margin-top: auto; padding-top: 1rem; }
+    footer { margin-top: 3rem; padding-bottom: 2rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Polhem documentation</h1>
+    <p>Open-source .NET libraries and tools</p>
+  </header>
+  <main>
+    <article>
+      <h2><a href="/polhem/">Polhem</a></h2>
+      <p>A definition-driven .NET framework for enterprise applications</p>
+      <p class="languages"><a href="/polhem/">English</a> · <a href="/polhem/zh-TW/" hreflang="zh-Hant-TW" lang="zh-Hant-TW">繁體中文</a></p>
+    </article>
+    <article>
+      <h2><a href="/polhem-oauth2/">Polhem.OAuth2</a></h2>
+      <p>One API to sign in from every kind of .NET application</p>
+      <p class="languages"><a href="/polhem-oauth2/">English</a> · <a href="/polhem-oauth2/zh-TW/" hreflang="zh-Hant-TW" lang="zh-Hant-TW">繁體中文</a></p>
+    </article>
+  </main>
+  <footer><a href="https://github.com/polhem-dev">GitHub</a></footer>
+</body>
+</html>
